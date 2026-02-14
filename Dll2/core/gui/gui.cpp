@@ -7,8 +7,6 @@ void drawGUI() {
 	if (ImGui::Begin("youhackme v1.0.0", NULL, ImGuiWindowFlags_NoResize)) {
 		if (ImGui::BeginTabBar("Tabs")) {
 			if (ImGui::BeginTabItem("executor")) {
-				ImGui::TableNextColumn();
-
 				ImVec2 avail = ImGui::GetContentRegionAvail();
 				ImGui::InputTextMultiline("##script", &script, ImVec2(avail.x - 2.0f, 180.0f), ImGuiInputTextFlags_AllowTabInput);
 				ImGui::Spacing();
@@ -27,11 +25,6 @@ void drawGUI() {
 					script = "";
 				}
 
-				ImGui::EndTabItem();
-			}
-
-			if (ImGui::BeginTabItem("mods")) {
-				ImGui::TableNextColumn();
 				ImGui::EndTabItem();
 			}
 			ImGui::EndTabBar();
