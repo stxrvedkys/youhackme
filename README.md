@@ -1,5 +1,7 @@
 # youhackme
 
+# THIS DOESN'T WORK, THIS WAS BEFORE THE V2 RELEASE
+
 **youhackme** is an open-source executor for Polytoria.
 
 ## features
